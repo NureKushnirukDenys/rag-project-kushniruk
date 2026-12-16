@@ -62,3 +62,4 @@ Thumbs.db
 ~$*
 # --- ЛБ-3: векторний індекс і кеш ембедингів (відтворюються build_index.py) ---
 data/index/
+results/lab-4/
