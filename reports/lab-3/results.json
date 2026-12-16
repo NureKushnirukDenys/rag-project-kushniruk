@@ -1,0 +1,330 @@
+{
+  "n_queries": 22,
+  "index": {
+    "persist_dir": "D:/rag_index/lab3/chroma",
+    "collection": "simplewiki_chunks",
+    "space": "cosine",
+    "max_neighbors": 16,
+    "ef_construction": 100,
+    "ef_search": 100
+  },
+  "metrics": {
+    "recall@1": 0.7727,
+    "recall@5": 0.9545,
+    "recall@10": 1.0,
+    "mrr@10": 0.8481
+  },
+  "per_query": [
+    {
+      "query_id": "q01",
+      "query": "What does computer science study?",
+      "title": "Computer science",
+      "relevant": [
+        "110_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "110_chunk_0000",
+        "6361_chunk_0000",
+        "110_chunk_0003"
+      ]
+    },
+    {
+      "query_id": "q02",
+      "query": "Which simple card sorting algorithm swaps pairs of cards until everything is in order?",
+      "title": "Computer science",
+      "relevant": [
+        "110_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "110_chunk_0001",
+        "6131_chunk_0005",
+        "6131_chunk_0003"
+      ]
+    },
+    {
+      "query_id": "q03",
+      "query": "What are the four main actions a computer performs?",
+      "title": "Computer",
+      "relevant": [
+        "112_chunk_0000",
+        "112_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "112_chunk_0001",
+        "112_chunk_0000",
+        "2957_chunk_0000"
+      ]
+    },
+    {
+      "query_id": "q04",
+      "query": "Who proposed the Analytical Engine, the first general mechanical computer?",
+      "title": "Computer",
+      "relevant": [
+        "112_chunk_0002"
+      ],
+      "rank": 1,
+      "top3": [
+        "112_chunk_0002",
+        "112_chunk_0003",
+        "112_chunk_0004"
+      ]
+    },
+    {
+      "query_id": "q05",
+      "query": "What is the Internet?",
+      "title": "Internet",
+      "relevant": [
+        "362_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "362_chunk_0000",
+        "362_chunk_0001",
+        "112_chunk_0012"
+      ]
+    },
+    {
+      "query_id": "q06",
+      "query": "Why do some governments block the internet?",
+      "title": "Internet",
+      "relevant": [
+        "362_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "362_chunk_0001",
+        "362_chunk_0000",
+        "905_chunk_0000"
+      ]
+    },
+    {
+      "query_id": "q07",
+      "query": "What is computer software?",
+      "title": "Software",
+      "relevant": [
+        "1987_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "1987_chunk_0000",
+        "3755_chunk_0002",
+        "1987_chunk_0001"
+      ]
+    },
+    {
+      "query_id": "q08",
+      "query": "What processing models are used for designing software, such as Waterfall or Agile?",
+      "title": "Software",
+      "relevant": [
+        "1987_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "1987_chunk_0001",
+        "1987_chunk_0000",
+        "6360_chunk_0002"
+      ]
+    },
+    {
+      "query_id": "q09",
+      "query": "What is malware and what kinds of harmful programs exist?",
+      "title": "Computer program",
+      "relevant": [
+        "2957_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "2957_chunk_0001",
+        "5824_chunk_0000",
+        "3755_chunk_0002"
+      ]
+    },
+    {
+      "query_id": "q10",
+      "query": "Who started the Linux kernel and when?",
+      "title": "Linux",
+      "relevant": [
+        "3620_chunk_0002"
+      ],
+      "rank": 1,
+      "top3": [
+        "3620_chunk_0002",
+        "3620_chunk_0000",
+        "4995_chunk_0000"
+      ]
+    },
+    {
+      "query_id": "q11",
+      "query": "Is the Linux kernel free software?",
+      "title": "Linux",
+      "relevant": [
+        "3620_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "3620_chunk_0000",
+        "3620_chunk_0001",
+        "3620_chunk_0006"
+      ]
+    },
+    {
+      "query_id": "q12",
+      "query": "What is the difference between high-level and low-level programming languages?",
+      "title": "Programming language",
+      "relevant": [
+        "6362_chunk_0001"
+      ],
+      "rank": 2,
+      "top3": [
+        "3925_chunk_0001",
+        "6362_chunk_0001",
+        "6362_chunk_0002"
+      ]
+    },
+    {
+      "query_id": "q13",
+      "query": "Name some examples of programming languages.",
+      "title": "Programming language",
+      "relevant": [
+        "6362_chunk_0000"
+      ],
+      "rank": 2,
+      "top3": [
+        "6362_chunk_0003",
+        "6362_chunk_0000",
+        "6362_chunk_0004"
+      ]
+    },
+    {
+      "query_id": "q14",
+      "query": "Which physical parts make up a computer, like CPU and RAM?",
+      "title": "Computer hardware",
+      "relevant": [
+        "4645_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "4645_chunk_0000",
+        "112_chunk_0014",
+        "112_chunk_0000"
+      ]
+    },
+    {
+      "query_id": "q15",
+      "query": "When was the wireless mouse invented and by which company?",
+      "title": "Computer mouse",
+      "relevant": [
+        "4690_chunk_0002"
+      ],
+      "rank": 1,
+      "top3": [
+        "4690_chunk_0002",
+        "4690_chunk_0001",
+        "4690_chunk_0000"
+      ]
+    },
+    {
+      "query_id": "q16",
+      "query": "How did Alan Turing help win World War II?",
+      "title": "Alan Turing",
+      "relevant": [
+        "13_chunk_0000",
+        "13_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "13_chunk_0001",
+        "5157_chunk_0002",
+        "4376_chunk_0014"
+      ]
+    },
+    {
+      "query_id": "q17",
+      "query": "What does a boot device do?",
+      "title": "Boot device",
+      "relevant": [
+        "69_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "69_chunk_0000",
+        "6364_chunk_0000",
+        "69_chunk_0001"
+      ]
+    },
+    {
+      "query_id": "q18",
+      "query": "What are raster graphics made of and which programs create them?",
+      "title": "Computer graphics",
+      "relevant": [
+        "6333_chunk_0000",
+        "6333_chunk_0001"
+      ],
+      "rank": 1,
+      "top3": [
+        "6333_chunk_0001",
+        "6333_chunk_0000",
+        "17_chunk_0000"
+      ]
+    },
+    {
+      "query_id": "q19",
+      "query": "When was Internet Explorer 1 first released?",
+      "title": "Internet Explorer",
+      "relevant": [
+        "3427_chunk_0002"
+      ],
+      "rank": 8,
+      "top3": [
+        "3427_chunk_0000",
+        "3427_chunk_0006",
+        "3427_chunk_0008"
+      ]
+    },
+    {
+      "query_id": "q20",
+      "query": "What is BSD and which systems are based on it?",
+      "title": "Berkeley Software Distribution",
+      "relevant": [
+        "6502_chunk_0000"
+      ],
+      "rank": 1,
+      "top3": [
+        "6502_chunk_0000",
+        "4822_chunk_0002",
+        "3752_chunk_0001"
+      ]
+    },
+    {
+      "query_id": "q21",
+      "query": "What is a molecule made of?",
+      "title": "Atom",
+      "relevant": [
+        "47_chunk_0001"
+      ],
+      "rank": 3,
+      "top3": [
+        "520_chunk_0000",
+        "3821_chunk_0000",
+        "47_chunk_0001"
+      ]
+    },
+    {
+      "query_id": "q22",
+      "query": "What does Newton's second law of motion say about force and mass?",
+      "title": "Acceleration",
+      "relevant": [
+        "63_chunk_0002"
+      ],
+      "rank": 5,
+      "top3": [
+        "2901_chunk_0001",
+        "3220_chunk_0000",
+        "5123_chunk_0004"
+      ]
+    }
+  ]
+}

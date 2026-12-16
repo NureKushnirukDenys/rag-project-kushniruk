@@ -1,0 +1,21 @@
+# Налаштування RAG-проєкту (ЛБ-3). Скопіюйте у config/settings.yaml, щоб змінити значення.
+data:
+  chunks_path: data/processed/chunks.jsonl   # корпус з ЛБ-2
+  eval_set_path: tests/eval-set.jsonl        # оцінювальний набір ЛБ-3
+
+embeddings:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 64
+  normalize: true          # L2-нормалізація -> косинусна подібність = скалярний добуток
+  device: cpu
+
+index:
+  persist_dir: data/index/chroma
+  collection: simplewiki_chunks
+  space: cosine            # метрика HNSW: cosine | l2 | ip
+  max_neighbors: 16        # HNSW M
+  ef_construction: 100     # HNSW ef_construction
+  ef_search: 100           # HNSW ef_search (підібрано у ЛБ-3)
+
+retrieval:
+  top_k: 5
