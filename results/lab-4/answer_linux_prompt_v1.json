@@ -1,0 +1,82 @@
+{
+  "query": "Who started the Linux kernel and when?",
+  "mode": "hybrid",
+  "model": "qwen2.5:3b",
+  "status": "refused",
+  "answer": "I don't know based on the provided context.",
+  "note": null,
+  "citations": [],
+  "contract": {
+    "valid": true,
+    "errors": [],
+    "invalid_citations": [],
+    "attempts": 1
+  },
+  "retrieved": [
+    {
+      "n": 1,
+      "chunk_id": "3620_chunk_0002",
+      "title": "Linux",
+      "score": 0.032266,
+      "ranks": {
+        "dense": 1,
+        "bm25": 3
+      }
+    },
+    {
+      "n": 2,
+      "chunk_id": "4995_chunk_0000",
+      "title": "GNU",
+      "score": 0.032266,
+      "ranks": {
+        "dense": 3,
+        "bm25": 1
+      }
+    },
+    {
+      "n": 3,
+      "chunk_id": "3620_chunk_0000",
+      "title": "Linux",
+      "score": 0.032258,
+      "ranks": {
+        "dense": 2,
+        "bm25": 2
+      }
+    },
+    {
+      "n": 4,
+      "chunk_id": "3620_chunk_0006",
+      "title": "Linux",
+      "score": 0.030769,
+      "ranks": {
+        "dense": 5,
+        "bm25": 5
+      }
+    },
+    {
+      "n": 5,
+      "chunk_id": "3620_chunk_0001",
+      "title": "Linux",
+      "score": 0.029644,
+      "ranks": {
+        "dense": 6,
+        "bm25": 9
+      }
+    }
+  ],
+  "timings": {
+    "retrieval_s": 1.52,
+    "generation_s": 9.15
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw_answer": "I don't know based on the provided context.",
+      "valid": true,
+      "errors": [],
+      "seconds": 9.15,
+      "prompt_tokens": 1710,
+      "output_tokens": 11
+    }
+  ]
+}

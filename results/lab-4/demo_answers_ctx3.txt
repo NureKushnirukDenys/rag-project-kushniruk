@@ -1,0 +1,138 @@
+==============================================================================
+Запит:   Who was Alan Turing and how did he help win World War II?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 13_chunk_0001      Alan Turing                          ranks: dense=1, bm25=1
+  [2] 13_chunk_0002      Alan Turing                          ranks: dense=2, bm25=3
+  [3] 4076_chunk_0000    Turing test                          ranks: dense=7, bm25=5
+------------------------------------------------------------------------------
+Відповідь:
+  Alan Turing was a founder of modern-day computer science and artificial
+  intelligence who designed a machine at Bletchley Park to break secret Enigma
+  encrypted messages used by the Nazi German war machine. This made the single
+  biggest contribution to the Allied victory in the war against Nazi Germany,
+  saving the lives of an estimated 2 million people and shortening World War
+  II. [1]
+------------------------------------------------------------------------------
+Статус:  відповідь з цитатами
+Джерела:
+  [1] 13_chunk_0001 - Alan Turing (https://simple.wikipedia.org/wiki/Alan%20Turing)
+Контракт: OK; спроб: 1
+Час:     пошук 1.63 с, генерація 1.54 с
+==============================================================================
+
+==============================================================================
+Запит:   Who started the Linux kernel and when?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 3620_chunk_0002    Linux                                ranks: dense=1, bm25=3
+  [2] 4995_chunk_0000    GNU                                  ranks: dense=3, bm25=1
+  [3] 3620_chunk_0000    Linux                                ranks: dense=2, bm25=2
+------------------------------------------------------------------------------
+Відповідь:
+  Linus Torvalds started the Linux kernel when he was attending the University
+  of Helsinki. [1]
+------------------------------------------------------------------------------
+Статус:  відповідь з цитатами
+Джерела:
+  [1] 3620_chunk_0002 - Linux (https://simple.wikipedia.org/wiki/Linux)
+Контракт: OK; спроб: 1
+Час:     пошук 0.02 с, генерація 0.63 с
+==============================================================================
+
+==============================================================================
+Запит:   What are the four main actions a computer performs?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 112_chunk_0000     Computer                             ranks: dense=2, bm25=1
+  [2] 112_chunk_0001     Computer                             ranks: dense=1, bm25=3
+  [3] 2957_chunk_0000    Computer program                     ranks: dense=3, bm25=9
+------------------------------------------------------------------------------
+Відповідь:
+  The four main actions a computer performs are inputting, storing,
+  outputting, and processing, as stated in [1].
+------------------------------------------------------------------------------
+Статус:  відповідь з цитатами
+Джерела:
+  [1] 112_chunk_0000 - Computer (https://simple.wikipedia.org/wiki/Computer)
+Контракт: OK; спроб: 1
+Час:     пошук 0.03 с, генерація 0.67 с
+==============================================================================
+
+==============================================================================
+Запит:   What is the difference between high-level and low-level programming languages?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 6362_chunk_0001    Programming language                 ranks: dense=2, bm25=1
+  [2] 3925_chunk_0001    Machine code                         ranks: dense=1, bm25=6
+  [3] 3925_chunk_0000    Machine code                         ranks: dense=5, bm25=2
+------------------------------------------------------------------------------
+Відповідь:
+  High-level programming languages require less knowledge about the hardware
+  compared to low-level programming languages. High-level languages abstract
+  away the hardware, making them easier to read and write. In contrast, low-
+  level languages are closer to the hardware, making them easier to translate
+  into machine code. [1]
+------------------------------------------------------------------------------
+Статус:  відповідь з цитатами
+Джерела:
+  [1] 6362_chunk_0001 - Programming language (https://simple.wikipedia.org/wiki/Programming%20language)
+Контракт: OK; спроб: 1
+Час:     пошук 0.04 с, генерація 1.13 с
+==============================================================================
+
+==============================================================================
+Запит:   Which simple card sorting algorithm swaps pairs of cards until everything is in order?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 110_chunk_0001     Computer science                     ranks: dense=1, bm25=1
+  [2] 6131_chunk_0000    Contract bridge                      ranks: dense=4, bm25=2
+  [3] 6131_chunk_0005    Contract bridge                      ranks: dense=2, bm25=5
+------------------------------------------------------------------------------
+Відповідь:
+  I don't know based on the provided context.
+------------------------------------------------------------------------------
+Статус:  відмова (недостатньо контексту)
+Контракт: OK; спроб: 2
+Час:     пошук 0.04 с, генерація 0.98 с
+==============================================================================
+
+==============================================================================
+Запит:   What is a hash table and why is it used in computer science?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 6501_chunk_0000    Collision detection                  ranks: dense=6, bm25=8
+  [2] 110_chunk_0000     Computer science                     ranks: dense=13, bm25=3
+  [3] 112_chunk_0011     Computer                             ranks: dense=1
+------------------------------------------------------------------------------
+Відповідь:
+  I don't know based on the provided context.
+------------------------------------------------------------------------------
+Статус:  відмова (недостатньо контексту)
+Контракт: OK; спроб: 2
+Час:     пошук 0.03 с, генерація 0.95 с
+==============================================================================
+
+==============================================================================
+Запит:   Who won the 2022 FIFA World Cup?
+Пошук:   hybrid   |   модель: qwen2.5:3b
+==============================================================================
+Знайдені чанки (контекст промпта):
+  [1] 6644_chunk_0006    June 1                               ranks: dense=2, bm25=3
+  [2] 402_chunk_0006     July                                 ranks: dense=1, bm25=10
+  [3] 3047_chunk_0015    England                              ranks: dense=3, bm25=12
+------------------------------------------------------------------------------
+Відповідь:
+  I don't know based on the provided context.
+------------------------------------------------------------------------------
+Статус:  відмова (недостатньо контексту)
+Контракт: OK; спроб: 2
+Час:     пошук 0.03 с, генерація 1.01 с
+==============================================================================
+

@@ -1,0 +1,80 @@
+{
+  "query": "What is BSD and which systems are based on it?",
+  "mode": "hybrid",
+  "model": "qwen2.5:3b",
+  "status": "answered",
+  "answer": "BSD is a kind of the UNIX operating system that is distributed for free since 1989. [2] It was started by people in Berkeley, California, USA in the year 1977. Many different kinds of BSD are developed by people from around the world. Systems based on BSD include FreeBSD, OpenBSD, NetBSD, and Mac OS X. [2] Other websites FreeBSD homepage OpenBSD homepage",
+  "note": null,
+  "citations": [
+    {
+      "n": 2,
+      "chunk_id": "6502_chunk_0000",
+      "title": "Berkeley Software Distribution",
+      "url": "https://simple.wikipedia.org/wiki/Berkeley%20Software%20Distribution"
+    }
+  ],
+  "contract": {
+    "valid": true,
+    "errors": [],
+    "invalid_citations": [],
+    "attempts": 2
+  },
+  "retrieved": [
+    {
+      "n": 1,
+      "chunk_id": "4822_chunk_0002",
+      "title": "UNIX",
+      "score": 0.032522,
+      "ranks": {
+        "dense": 2,
+        "bm25": 1
+      }
+    },
+    {
+      "n": 2,
+      "chunk_id": "6502_chunk_0000",
+      "title": "Berkeley Software Distribution",
+      "score": 0.032266,
+      "ranks": {
+        "dense": 1,
+        "bm25": 3
+      }
+    },
+    {
+      "n": 3,
+      "chunk_id": "3752_chunk_0000",
+      "title": "List of operating systems",
+      "score": 0.031514,
+      "ranks": {
+        "dense": 5,
+        "bm25": 2
+      }
+    }
+  ],
+  "timings": {
+    "retrieval_s": 1.54,
+    "generation_s": 5.16
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw_answer": "BSD is a kind of the UNIX operating system that is distributed for free since 1989. It was started by people in Berkeley, California, USA in the year 1977. Many different kinds of BSD are developed by people from around the world. Systems based on BSD include FreeBSD, OpenBSD, NetBSD, and Mac OS X. Other websites FreeBSD homepage OpenBSD homepage",
+      "valid": false,
+      "errors": [
+        "the answer has no citations"
+      ],
+      "seconds": 3.82,
+      "prompt_tokens": 1029,
+      "output_tokens": 81
+    },
+    {
+      "attempt": 2,
+      "raw_answer": "BSD is a kind of the UNIX operating system that is distributed for free since 1989. [2] It was started by people in Berkeley, California, USA in the year 1977. Many different kinds of BSD are developed by people from around the world. Systems based on BSD include FreeBSD, OpenBSD, NetBSD, and Mac OS X. [2] Other websites FreeBSD homepage OpenBSD homepage",
+      "valid": true,
+      "errors": [],
+      "seconds": 1.34,
+      "prompt_tokens": 1195,
+      "output_tokens": 87
+    }
+  ]
+}

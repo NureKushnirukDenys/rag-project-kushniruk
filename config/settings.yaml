@@ -1,0 +1,41 @@
+# Локальні налаштування (ЛБ-4). Відрізняються від settings.example.yaml лише шляхом індексу:
+# Chroma на Windows не записує файли HNSW-індексу в шлях з кирилицею (D:\Все\Учеба\...),
+# тому використовується індекс, побудований у ЛБ-3, у папці з латинським шляхом.
+data:
+  chunks_path: data/processed/chunks.jsonl   # корпус з ЛБ-2
+  eval_set_path: tests/eval-set.jsonl        # оцінювальний набір ЛБ-3
+
+embeddings:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 64
+  normalize: true          # L2-нормалізація -> косинусна подібність = скалярний добуток
+  device: cpu
+
+index:
+  persist_dir: D:/rag_index/lab3/chroma   # індекс ЛБ-3 (латинський шлях)
+  collection: simplewiki_chunks
+  space: cosine            # метрика HNSW: cosine | l2 | ip
+  max_neighbors: 16        # HNSW M
+  ef_construction: 100     # HNSW ef_construction
+  ef_search: 100           # HNSW ef_search (підібрано у ЛБ-3)
+
+retrieval:
+  top_k: 5                 # скільки чанків повертає ретривер
+  mode: hybrid             # dense | bm25 | hybrid (типовий режим CLI)
+  candidate_k: 20          # глибина списків dense і BM25 перед злиттям RRF
+  rrf_k: 60                # параметр k у формулі RRF (Cormack et al., 2009)
+  bm25:
+    k1: 1.5                # насичення частоти терма
+    b: 0.75                # нормалізація за довжиною чанка
+    include_title: true    # додавати назву статті до тексту чанка для BM25
+
+generation:
+  host: http://localhost:11434   # адреса сервера Ollama
+  model: qwen2.5:3b              # локальна модель (до 7B параметрів)
+  context_chunks: 3              # скільки знайдених чанків іде у промпт (3-5; 3 — менше хибних відмов, див. звіт)
+  temperature: 0.0               # детермінована генерація
+  seed: 42
+  num_ctx: 4096                  # вікно контексту моделі, токенів
+  num_predict: 400               # максимальна довжина відповіді, токенів
+  max_retries: 1                 # повторних спроб, якщо цитати не пройшли перевірку
+  recheck_refusals: true         # при відмові — одна повторна перевірка контексту

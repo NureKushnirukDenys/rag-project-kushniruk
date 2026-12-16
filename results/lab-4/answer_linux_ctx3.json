@@ -1,0 +1,69 @@
+{
+  "query": "Who started the Linux kernel and when?",
+  "mode": "hybrid",
+  "model": "qwen2.5:3b",
+  "status": "answered",
+  "answer": "Linus Torvalds started the Linux kernel when he was attending the University of Helsinki. [1]",
+  "note": null,
+  "citations": [
+    {
+      "n": 1,
+      "chunk_id": "3620_chunk_0002",
+      "title": "Linux",
+      "url": "https://simple.wikipedia.org/wiki/Linux"
+    }
+  ],
+  "contract": {
+    "valid": true,
+    "errors": [],
+    "invalid_citations": [],
+    "attempts": 1
+  },
+  "retrieved": [
+    {
+      "n": 1,
+      "chunk_id": "3620_chunk_0002",
+      "title": "Linux",
+      "score": 0.032266,
+      "ranks": {
+        "dense": 1,
+        "bm25": 3
+      }
+    },
+    {
+      "n": 2,
+      "chunk_id": "4995_chunk_0000",
+      "title": "GNU",
+      "score": 0.032266,
+      "ranks": {
+        "dense": 3,
+        "bm25": 1
+      }
+    },
+    {
+      "n": 3,
+      "chunk_id": "3620_chunk_0000",
+      "title": "Linux",
+      "score": 0.032258,
+      "ranks": {
+        "dense": 2,
+        "bm25": 2
+      }
+    }
+  ],
+  "timings": {
+    "retrieval_s": 1.74,
+    "generation_s": 0.46
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw_answer": "Linus Torvalds started the Linux kernel when he was attending the University of Helsinki. [1]",
+      "valid": true,
+      "errors": [],
+      "seconds": 0.46,
+      "prompt_tokens": 1059,
+      "output_tokens": 22
+    }
+  ]
+}
