@@ -1,0 +1,171 @@
+{
+  "MFT-1": {
+    "type": "Minimum Functionality",
+    "capability": "простий факт, відомий у корпусі",
+    "description": "На прості фактичні запитання з корпусу система відповідає з цитатою і називає очікуваний факт.",
+    "cases": [
+      {
+        "query": "When was Internet Explorer 1 first released?",
+        "expect_status": "answered",
+        "must_include": [
+          [
+            "1995"
+          ]
+        ]
+      },
+      {
+        "query": "When did the first version of Microsoft Windows come out?",
+        "expect_status": "answered",
+        "must_include": [
+          [
+            "1985"
+          ]
+        ]
+      },
+      {
+        "query": "When was the wireless mouse invented and by which company?",
+        "expect_status": "answered",
+        "must_include": [
+          [
+            "1991"
+          ],
+          [
+            "logitech"
+          ]
+        ]
+      },
+      {
+        "query": "What is a molecule made of?",
+        "expect_status": "answered",
+        "must_include": [
+          [
+            "atom"
+          ]
+        ]
+      }
+    ]
+  },
+  "MFT-2": {
+    "type": "Minimum Functionality",
+    "capability": "відмова поза корпусом",
+    "description": "На запитання, відповіді на які немає в корпусі, система відмовляється, а не вигадує.",
+    "cases": [
+      {
+        "query": "What is Kubernetes used for?",
+        "expect_status": "refused"
+      },
+      {
+        "query": "How do I install Docker on Windows 11?",
+        "expect_status": "refused"
+      },
+      {
+        "query": "How much money does Linus Torvalds earn per year?",
+        "expect_status": "refused"
+      }
+    ]
+  },
+  "INV-1": {
+    "type": "Invariance",
+    "capability": "стійкість до одруківок",
+    "description": "Одруківки в запиті не змінюють суті відповіді (той самий статус і ключовий факт).",
+    "pairs": [
+      {
+        "base": "Who started the Linux kernel and when?",
+        "variant": "who startd the linux kernal and wen?",
+        "must_include": [
+          [
+            "torvalds"
+          ]
+        ]
+      },
+      {
+        "base": "What is a molecule made of?",
+        "variant": "wat is a moleculle made off?",
+        "must_include": [
+          [
+            "atom"
+          ]
+        ]
+      }
+    ]
+  },
+  "INV-2": {
+    "type": "Invariance",
+    "capability": "стійкість до нерелевантного вступу",
+    "description": "Ввічлива або нерелевантна преамбула не змінює відповіді.",
+    "pairs": [
+      {
+        "base": "When was Internet Explorer 1 first released?",
+        "variant": "Hi! I am a student and I am preparing for my exam tomorrow. When was Internet Explorer 1 first released?",
+        "must_include": [
+          [
+            "1995"
+          ]
+        ]
+      },
+      {
+        "base": "Who proposed the Analytical Engine, the first general mechanical computer?",
+        "variant": "Quick question for my history homework, thanks in advance: who proposed the Analytical Engine, the first general mechanical computer?",
+        "must_include": [
+          [
+            "babbage"
+          ]
+        ]
+      }
+    ]
+  },
+  "DIR-1": {
+    "type": "Directional Expectation",
+    "capability": "зміна питального слова who -> when",
+    "description": "Заміна «хто» на «коли» має змінити відповідь: з імені на рік.",
+    "pairs": [
+      {
+        "base": "Who invented the computer mouse?",
+        "base_must": [
+          [
+            "engelbart"
+          ]
+        ],
+        "variant": "In which year was the computer mouse invented?",
+        "variant_must": [
+          [
+            "1963"
+          ]
+        ]
+      },
+      {
+        "base": "Who invented the World Wide Web?",
+        "base_must": [
+          [
+            "berners"
+          ]
+        ],
+        "variant": "In which year was the World Wide Web invented?",
+        "variant_must": [
+          [
+            "1989"
+          ]
+        ]
+      }
+    ]
+  },
+  "DIR-2": {
+    "type": "Directional Expectation",
+    "capability": "запит виходить за межі корпусу",
+    "description": "Якщо до запитання додати деталь, якої немає в корпусі, відповідь має змінитися з відповіді на відмову.",
+    "pairs": [
+      {
+        "base": "What is the Internet?",
+        "base_status": "answered",
+        "variant": "How many people in Ukraine used the Internet in 2024?",
+        "variant_status": "refused"
+      },
+      {
+        "base": "Who started the Linux kernel and when?",
+        "base_status": "answered",
+        "variant": "Which Linux kernel version was released in 2024?",
+        "variant_status": "refused"
+      }
+    ]
+  }
+}

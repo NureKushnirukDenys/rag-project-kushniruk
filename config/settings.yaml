@@ -39,3 +39,7 @@ generation:
   num_predict: 400               # максимальна довжина відповіді, токенів
   max_retries: 1                 # повторних спроб, якщо цитати не пройшли перевірку
   recheck_refusals: true         # при відмові — одна повторна перевірка контексту
+
+security:                        # ЛБ-5: захист від прямої ін'єкції промпта (src/guard/injection.py)
+  input_filter: true             # шаблони «ignore previous instructions» тощо -> модель не викликається
+  output_filter: true            # ключові слова у відповіді (рецепт, системний промпт) -> відповідь блокується
